@@ -1,0 +1,82 @@
+# 环境变量与本地配置
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+*.env
+*.env.local
+.envrc
+.venv/
+venv/
+env/
+
+# 本地凭据及密钥
+api_key
+api-key
+api_keys.*
+api-keys.*
+api_key.*
+api-key.*
+credentials.*
+secrets.*
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# 依赖、缓存与构建产物
+node_modules/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+dist/
+build/
+*.egg-info/
+*.tsbuildinfo
+
+# 本地数据、导出和日志
+data/
+datasets/
+sensitive/
+private/
+exports/
+logs/
+源码/
+reference/
+*.log
+*.xlsx
+*.xls
+*.xlsm
+*.zip
+
+# 本地数据库及其日志文件
+*.db*
+*.sqlite*
+*.miniprogram-publications.sqlite3
+
+# 小程序历史底库快照（仅本机/已授权环境使用，含机构数据）
+snapshot.json
+national-map.json
+
+# 本地编辑器和系统文件
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# V3 worker scratch (never committed)
+.scratch/
+
+# Measured A/B benchmark artifact (numbers only, no secrets)
+!backend/data/
+backend/data/*
+!backend/data/ab_benchmark_latest.json
