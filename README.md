@@ -45,7 +45,7 @@ npm ci
 npm run dev
 ```
 
-Open http://127.0.0.1:5173 and http://127.0.0.1:8000/docs for the UI and API documentation. Synthetic fixtures are not actual panda records. The public encyclopedia pages that depend on an authorized legacy snapshot or media assets will have limited or empty content in this edition.
+Open http://127.0.0.1:5173 and http://127.0.0.1:8000/docs for the UI and API documentation. Select the local guest-demo entry in the workbench to browse synthetic batches; guest access is read-only. Synthetic fixtures are not actual panda records. The public encyclopedia pages that depend on an authorized legacy snapshot or media assets will have limited or empty content in this edition.
 
 ## Source map
 
